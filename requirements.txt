@@ -15,7 +15,7 @@ python-dotenv==1.2.1
 Python==3.10.19
 pytz==2025.2
 rave-python==1.4.2
-requests==2.32.5
+requests==2.33.0
 six==1.17.0
 sqlparse==0.5.5
 typing_extensions==4.15.0
