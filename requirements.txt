@@ -11,7 +11,7 @@ packaging==26.0
 prompt_toolkit==3.0.52
 pycryptodome==3.23.0
 python-dateutil==2.9.0.post0
-python-dotenv==1.2.1
+python-dotenv==1.2.2
 Python==3.10.19
 pytz==2025.2
 rave-python==1.4.2
